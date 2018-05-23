@@ -8,7 +8,7 @@ This wiki is destined to both players and developers. A player guide will explai
 * Basic Cards
 * Jobs
 #### UI specifics
-* CLI Basic Commands
+* [CLI Basic Commands](CLI-Basic-Commands)
 
 ### Server Guide
 * Matchmaker
